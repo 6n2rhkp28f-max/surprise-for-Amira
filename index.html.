@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Amira ♡</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#f8e8ec,#eadde9);
+  font-family: Georgia, serif;
+  color: #684b59;
+  text-align: center;
+}
+.card {
+  background: #fffafc;
+  padding: 35px 25px;
+  margin: 20px;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #a9879740;
+  max-width: 360px;
+  width: 100%;
+}
+h1 { font-size: 27px; }
+p { line-height: 1.8; }
+input, button {
+  padding: 12px;
+  border: 1px solid #d9b9c8;
+  border-radius: 12px;
+  font-size: 16px;
+  margin: 8px;
+}
+button {
+  background: #b9829b;
+  color: white;
+  border: none;
+}
+#message { display: none; }
+.heart { font-size: 28px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">♡</div>
+  <h1>A Little Surprise for You</h1>
+  <h2>Hii, pretty girl! ♡</h2>
+  <p>A little surprise is waiting for you.</p>
+  <p>Password clue: angka tahun baru</p>
+  <input id="pass" type="password" placeholder="Enter password">
+  <br>
+  <button onclick="openMessage()">Open my surprise ♡</button>
+
+  <div id="message">
+    <h2>Happy New Year 2027!</h2>
+    <p>Hi Amira,</p>
+    <p>
+    I hope this new year brings you happiness,
+    beautiful memories, and countless reasons to smile.
+    Thank you for being someone special.
+    </p>
+    <p>May this year be kinder and brighter for you.</p>
+    <p>With love,</p>
+    <h3>Arga ♡</h3>
+    <p>buat Amira ♡</p>
+  </div>
+</div>
+<script>
+function openMessage() {
+  if (document.getElementById("pass").value === "2027") {
+    document.getElementById("message").style.display = "block";
+  } else {
+    alert("Wrong password! Try again ♡");
+  }
+}
+</script>
+</body>
+</html>
